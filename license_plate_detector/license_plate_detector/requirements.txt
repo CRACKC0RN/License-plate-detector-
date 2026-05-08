@@ -1,0 +1,8 @@
+# Real-Time Car License Plate Detection – Requirements
+# Install with:  pip install -r requirements.txt
+
+opencv-python>=3.4.0
+numpy>=1.17.2
+scikit-image>=0.16.2
+tensorflow>=2.0.0
+imutils>=0.5.3
